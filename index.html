@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Website - Task 4</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">MySite</div>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Build Clean, Responsive Websites</h1>
+    <p>This layout starts as a multi-column desktop page and adapts smoothly to mobile screens using CSS media queries.</p>
+    <a href="#services" class="btn">Explore Services</a>
+  </section>
+
+  <main class="container">
+    <article class="main-content" id="about">
+      <h2>Welcome to Our Platform</h2>
+      <img
+        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80"
+        alt="Laptop displaying code on a desk"
+        class="featured-img"
+      />
+      <p>
+        On desktop screens, this content sits beside a sidebar in a two-column
+        layout. Once the viewport width drops to 768px or below, the columns
+        stack vertically so everything remains easy to read without zooming or
+        scrolling sideways.
+      </p>
+      <div class="card-grid" id="services">
+        <div class="card">
+          <h3>Flexible Grids</h3>
+          <p>Columns switch from side-by-side rows to a single stacked column on smaller devices.</p>
+        </div>
+        <div class="card">
+          <h3>Fluid Images</h3>
+          <p>Images scale down inside their parent containers so they never break the screen width.</p>
+        </div>
+      </div>
+    </article>
+
+    <aside class="sidebar" id="contact">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Getting Started Guide</a></li>
+        <li><a href="#">CSS Flexbox Cheat Sheet</a></li>
+        <li><a href="#">Media Queries Reference</a></li>
+        <li><a href="#">Contact Support</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 MySite. Designed for Desktop &amp; Mobile.</p>
+  </footer>
+</body>
+</html>
